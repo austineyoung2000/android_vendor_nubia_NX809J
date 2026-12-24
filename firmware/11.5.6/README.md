@@ -1,10 +1,15 @@
-# NX809J 11.5.6 MR1 GB experimental vendor migration
+# NX809J 11.5.6 MR1 GB vendor baseline (RR 17)
 
-This is an **unvalidated vendor-only experiment** based on the working RR 17
-native SM8850 V5 branch. Do not use it as a public release or flash before
-compatibility/rollback review and device testing. Original V5 sources, pins,
-vendor tree and branch remain available. The public repo intentionally contains
-recipes, hashes and scripts, not the proprietary stock image or binary delta.
+The RR-specific `nx809j-rr17` branch uses the boot-tested July 9, 2026 Android
+16 vendor with the native SM8850 V5 display overlay. The signed experimental
+UPDATE booted on physical NX809J hardware with SELinux enforcing; fixed
+60/90/120/144 Hz modes, Auto configuration, camera and camera audio, incoming
+SMS, and idle thermal readings were confirmed by the maintainer. Dynamic Auto
+switching, active cellular calls/data, gaming, and long-term soak are not
+fully validated. The acoustic service is declared as an on-demand HAL, not a
+required always-running process. The 11.0.18 V5 rollback branch and historical
+11.5.6 experimental branch are preserved. No proprietary stock image or
+binary delta is published here, only recipes, hashes and review tooling.
 
 ## What changed
 
@@ -59,20 +64,23 @@ hash, then publishes the delta to
 `~/.cache/nx809j/vendor-11.5.6/vendor.xdelta`. The audited example was 109 MiB.
 
 **Manual direct image:** skip XDelta and set
-`NX809J_VENDOR_1156_IMAGE=/absolute/path/to/vendor_a.img` in the experimental
+`NX809J_VENDOR_1156_IMAGE=/absolute/path/to/vendor_a.img` in the normal RR
 packaging command. The helper copies that input read-only and verifies the
 same exact target SHA-256 and AVB hashtree. Both routes still require the
 pinned old RR donor and a matching completed RR target-files/EDL staging kit.
 Both use the exact same eight V5 output hashes from native-display-v5.json.
-The device tree's experimental helper verifies the full stock-derived
+The device tree's native V5 helper verifies the full stock-derived
 filesystem metadata against the rebuilt vendor plus eight replacements.
 
-Use the matching experimental manifest and dedicated
-`nx809j-ota-1156 --native-v5 --update --vintf-only`.
-This validates staged VINTF without signing an OTA. No phone or source inputs
-are modified and no previous rollback packages are removed. The
-`nx809j-1156` build helper rebuilds an EDL staging kit and runs that preflight.
-Do not mistake the kit for an updated vendor EDL release.
+Use the matching RR `nx809j-rr17` manifest. The ordinary `nx809j` helper
+builds a donor staging kit and automatically generates a signed 11.5.6 V5
+UPDATE after the strict metadata, VINTF and payload checks. Run
+`nx809j-ota --native-v5 --update --vintf-only` for compatibility preflight
+alone, or `nx809j-ota --native-v5 --update` for a signed UPDATE from matching
+completed artifacts. No build or packaging command flashes the device.
+Cleanup after a successful ordinary build keeps the current and two previous
+completed build generations; archive a known-good rollback separately.
+Do not mistake the staging kit for an updated vendor EDL release.
 
 ## Source blob review (manual source-built vendor development)
 
@@ -118,6 +126,6 @@ python3 vendor/nubia/NX809J/firmware/11.5.6/audit-companions.py \\
 This compares pinned old ODM, vendor_dlkm and system_dlkm content with the
 verified targets; it reports changed modules and module metadata. It only
 reads firmware inputs and removes its temporary extracts. This is an audit,
-not permission to mix incompatible kernel modules. Keep boot, DTBO, vendor_boot
-and old DLKMs unchanged for the first vendor-only experiment; evaluate actual
-kernel/module ABI, HAL contracts and device logs before signing/flashing.
+not permission to mix incompatible kernel modules. The promoted, boot-tested UPDATE keeps boot, DTBO, vendor_boot, ODM and old
+DLKMs unchanged. Evaluate module ABI and runtime logs before any future
+companion partition migration.
