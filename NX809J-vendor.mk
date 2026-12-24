@@ -2529,7 +2529,6 @@ PRODUCT_PACKAGES += \
     SdCameraTests \
     ImsRtpService-aidl.xml \
     Manifest_IListenSoundModel.xml \
-    Manifest_IPAL.xml \
     android.hardware.drm-service.xml \
     android.hardware.gatekeeper-service-qti.xml \
     android.hardware.gnss-aidl-service-qti.xml \

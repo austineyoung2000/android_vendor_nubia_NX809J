@@ -38029,6 +38029,9 @@ prebuilt_etc_xml {
 
 prebuilt_etc_xml {
     name: "Manifest_IPAL.xml",
+    // Native SM8850 libpalipcservice installs the same VINTF fragment.
+    // Preserve the stock XML; suppress only this duplicate build install.
+    enabled: false,
     owner: "nubia",
     src: "proprietary/vendor/etc/vintf/manifest/Manifest_IPAL.xml",
     filename_from_src: true,
