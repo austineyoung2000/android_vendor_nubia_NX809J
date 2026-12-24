@@ -5,7 +5,7 @@
 soong_namespace {
     imports: [
         "device/nubia/NX809J",
-        "hardware/qcom-caf/sm8750",
+        "hardware/qcom-caf/sm8850",
         "hardware/qcom-caf/wlan",
         "vendor/qcom/opensource/commonsys-intf/display",
         "external/OpenCL-ICD-Loader",
