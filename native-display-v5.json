@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "device": "NX809J",
+  "baseline": "native-sm8850-v5",
+  "donor_sha256": "259f7bc6162c3b556e71c3cea87a6d935f7e270ded7124af3123a43d826706eb",
+  "donor_size": 1285353472,
+  "core": "cd41ca0ccf7e562901193bcd2adaadfa43fb8e50",
+  "hal": "5d4394810ea68c75cbe29b29f8f79b80f036e87a",
+  "intf": "70a4f1221f36758cb22595470571fcee5b976561",
+  "files": {
+    "lib64/libsdmcore.so": {
+      "intermediate": "core/sdm/libs/core/libsdmcore/android_vendor_arm64_armv9-a_shared/libsdmcore.so",
+      "sha256": "2154aee1a7162722267a6bc4d482daf2949d06fb64e5fd5c819654a1aefbf8c5"
+    },
+    "lib64/libsdmclient.so": {
+      "intermediate": "core/sdmclient/libsdmclient/android_vendor_arm64_armv9-a_shared/libsdmclient.so",
+      "sha256": "230435da4d0bb28d9616483ac4e126b48e0a52c1ca3aa9668a472632b55b9063"
+    },
+    "lib64/libsdmdal.so": {
+      "intermediate": "core/sdm/libs/dal/libsdmdal/android_vendor_arm64_armv9-a_shared/libsdmdal.so",
+      "sha256": "5d3af75e733f938638d454bf5fe0b7e41fe22dd386bec9a0a322dd318ee96d07"
+    },
+    "lib64/libsdmutils.so": {
+      "intermediate": "core/sdm/libs/utils/libsdmutils/android_vendor_arm64_armv9-a_shared/libsdmutils.so",
+      "sha256": "f534a2afba54d5f9941003395c5193093020a770ca6c88907d1d24ab69e6c222"
+    },
+    "lib64/libdrmutils.so": {
+      "intermediate": "core/libdrmutils/libdrmutils/android_vendor_arm64_armv9-a_shared/libdrmutils.so",
+      "sha256": "5af733907e73f83906c6e34678f6ac8780112d881eb382633f820da961210784"
+    },
+    "lib64/libsdedrm.so": {
+      "intermediate": "core/sde-drm/libsdedrm/android_vendor_arm64_armv9-a_shared/libsdedrm.so",
+      "sha256": "9097f509ccd07415ac37ac8be22f8a01769226ef55528c8a4e589ba6884a918a"
+    },
+    "lib64/libgpu_tonemapper.so": {
+      "intermediate": "hal/gpu_tonemapper/libgpu_tonemapper/android_vendor_arm64_armv9-a_shared/libgpu_tonemapper.so",
+      "sha256": "9949e442f2dac671d4b96d56b288c605175ae4ae94c9d0b0bc5c80c7000288f0"
+    },
+    "bin/hw/vendor.qti.hardware.display.composer-service": {
+      "intermediate": "hal/composer/vendor.qti.hardware.display.composer-service/android_vendor_arm64_armv9-a/vendor.qti.hardware.display.composer-service",
+      "sha256": "a2172ccf9269694b9516ee694e427efb5c8fac5084887db30840a50c5221c6b4"
+    }
+  }
+}
