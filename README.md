@@ -21,3 +21,7 @@ no tested clean/EDL migration or stock-to-RR shortcut is implied.
 
 Rollback: `nx809j-rr17-display-exp` (11.0.18 V5). Historical migration:
 `nx809j-rr17-vendor-11.5.6-exp`. The separate `lineage-23` branch is untouched.
+
+## Experimental self-extraction
+
+This branch stages a Muppets-style 11.5.6 vendor candidate from locally verified firmware. See [source extraction and validation](firmware/11.5.6/source-extraction.md). The existing committed build inputs are intentionally unchanged until the candidate is reviewed; this is not a source-vendor release or a debloat.
