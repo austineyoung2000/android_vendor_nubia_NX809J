@@ -2528,7 +2528,6 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.gpudrivers.canoe.api36 \
     SdCameraTests \
     ImsRtpService-aidl.xml \
-    Manifest_IAGM.xml \
     Manifest_IListenSoundModel.xml \
     Manifest_IPAL.xml \
     android.hardware.drm-service.xml \
