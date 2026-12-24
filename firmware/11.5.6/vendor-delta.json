@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "device": "NX809J",
+  "platform": "canoe",
+  "android_vendor_sdk": 36,
+  "baseline": "11.0.18-GB",
+  "target": "11.5.6MR1-GB",
+  "method": "xdelta3-vcdiff",
+  "source": {
+    "size": 1285353472,
+    "sha256": "259f7bc6162c3b556e71c3cea87a6d935f7e270ded7124af3123a43d826706eb"
+  },
+  "target_vendor": {
+    "size": 1369305088,
+    "sha256": "cfa2b38c8a330f2b2fd06ad550d6eb61191c13c55503e825c89287bc09eab5fa",
+    "uuid": "d3826e9b-442c-dc5b-b0eb-e8a695380bc4"
+  },
+  "display_contract": "native-display-v5.json",
+  "scope": "vendor-only; stock 11.5.6 vendor then eight pinned V5 display files; old ODM/DLKM/boot unchanged"
+}
