@@ -5,7 +5,7 @@
   "android_vendor_sdk": 36,
   "baseline": "11.0.18-GB",
   "target": "11.5.9_GB",
-  "status": "audit-only; delta and integration not yet enabled",
+  "status": "boot-verified hybrid UPDATE; full hardware and charging soak pending",
   "method": "xdelta3-vcdiff",
   "source": {
     "size": 1285353472,
@@ -38,5 +38,11 @@
     "oem_signature_verified": false
   },
   "display_contract": "native-display-v5.json",
-  "scope": "offline audit only; preserve default 11.5.6 and do not flash raw 11.5.9; build candidate requires reviewed external descriptor and separate reconstructed metadata-preserving hybrid, runtime tests and signed OTA validation"
+  "scope": "Reconstruct pinned stock 11.5.9 with a separate local delta, then preserve eight V5 binaries and guarded resolution XML. Retain 11.5.6 as a supported alternative. Keep donor boot, ODM and DLKM unchanged. Do not flash raw stock vendor.",
+  "hybrid": {
+    "size": 1387360256,
+    "sha256": "bc9afa4c5f3fdb22b9ed84c5db2030a2f59f1fb1da83eeb037de9cbbc554c164",
+    "boot_verified": true,
+    "selinux": "Enforcing"
+  }
 }
