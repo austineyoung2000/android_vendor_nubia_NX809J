@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "device": "NX809J",
+  "platform": "canoe",
+  "android_vendor_sdk": 36,
+  "baseline": "11.0.18-GB",
+  "target": "11.5.9_GB",
+  "status": "audit-only; delta and integration not yet enabled",
+  "method": "xdelta3-vcdiff",
+  "source": {
+    "size": 1285353472,
+    "sha256": "259f7bc6162c3b556e71c3cea87a6d935f7e270ded7124af3123a43d826706eb"
+  },
+  "target_vendor": {
+    "size": 1387360256,
+    "sha256": "f3429fea93381b5cf09d97b0e3682aed3f4b999203e5315baf7cac5900509013",
+    "uuid": "da9d2ad9-32fc-5250-84d4-0a7c67799925",
+    "logical_partition": "vendor_a",
+    "descriptor_partition": "vbmeta_b",
+    "fingerprint": "REDMAGIC/NX809J-UN/NX809J:16/BQ2A.250705.001-BP2A.250605.031.A3/20261021.233144:user/release-keys",
+    "security_patch": "2026-10-01"
+  },
+  "external_hashtree": {
+    "algorithm": "sha256",
+    "data_bytes": 1372078080,
+    "data_block_size": 4096,
+    "hash_block_size": 4096,
+    "tree_offset": 1372078080,
+    "tree_size": 10813440,
+    "salt": "80fb0c313ba5df0880ef81ebecd11222012c03eb07e43d116bcef8f22b66e1b1",
+    "root_digest": "924cc5cb4ca2a01ca1d8ae230514ba1b3461b4537fc74a28c64b22752d4260ef",
+    "fec_offset": 1382891520,
+    "fec_size": 10936320,
+    "fec_complete": false,
+    "embedded_footer": false,
+    "verified_data_and_tree": true,
+    "independent_veritysetup_exit": 0,
+    "oem_signature_verified": false
+  },
+  "display_contract": "native-display-v5.json",
+  "scope": "offline audit only; preserve default 11.5.6 and do not flash raw 11.5.9; build candidate requires reviewed external descriptor and separate reconstructed metadata-preserving hybrid, runtime tests and signed OTA validation"
+}
