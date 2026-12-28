@@ -69,3 +69,6 @@ gettid: 1
 # added after manual check
 setpriority: 1
 pselect6: 1
+
+# NX809J deep audit: QAPE initialization attempts lseek on an open descriptor.
+lseek: 1
